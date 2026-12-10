@@ -1,0 +1,1 @@
+on created if title matches "^Moz.*fox$" then set geometry 0 0 800 600

@@ -1,0 +1,1 @@
+on maximized if title contains "Mozilla" & !(type is "dialog") then move 10 20

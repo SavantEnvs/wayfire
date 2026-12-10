@@ -1,0 +1,1 @@
+on created if focusable is true then assign_workspace 1 1 else set_always_on_top

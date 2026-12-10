@@ -1,0 +1,1 @@
+on created if (app_id equals "firefox") | (width equals 640) then maximize else minimize

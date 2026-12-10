@@ -1,0 +1,11 @@
+project: savantenvs/wayfire
+target: fuzz_xml_metadata
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_xml_metadata/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_xml_metadata
+    libfuzzer: true
+    timeout: 5
